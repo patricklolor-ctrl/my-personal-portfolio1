@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Patrick Laurence Lolor | Information Technology Student</title>
+  <meta name="description" content="Portfolio of an Information Technology student: skills, laboratory experiences and projects.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="trick.css">
+</head>
+<body>
+  <header>
+    <a class="logo" href="#home">MyPortfolio</a>
+    <button id="menuBtn" class="menu-btn" aria-controls="nav" aria-expanded="false">Menu</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#labs">Laboratory</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="home" id="home">
+      <div>
+        <h1>Hello, I'm <span data-name>Patrick Laurence Lolor</span></h1>
+        <h3><span id="typing"></span></h3>
+        <p>I am an Information Technology student interested in how hardware and software work together. I build websites, practice programming and learn by doing in the laboratory.</p>
+        <div class="actions">
+          <a href="#labs" class="btn">Explore My Work</a>
+          <a href="#contact" class="btn outline">Contact Me</a>
+        </div>
+      </div>
+      <div class="avatar"><img src="images/profile.jpg" alt="Profile photo"></div>
+    </section>
+
+    <section id="about">
+      <h2>About Me</h2>
+      <div class="about">
+        <aside class="card profile">
+          <div class="frame"><img src="images/profile.jpg" alt=""></div>
+          <h3 data-name>Patrick Laurence Lolor</h3>
+          <p>Information Technology Student</p>
+        </aside>
+        <div>
+          <p>Hi! I'm <span data-name>Patrick Laurence Lolor</span>, a student who is passionate about technology, programming and web development. I enjoy learning new skills and creating websites.</p>
+          <p>My interests include programming, computer hardware, software development, artificial intelligence and new technology. I want to apply what I learn to systems that solve real problems.</p>
+          <h3>Education</h3>
+          <div class="edu">
+            <strong>Bachelor of Science in Information Technology</strong>
+            <span>Caraga State University Cabadbaran Campus,Year 2026-2027</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <h2>Technical Skills</h2>
+      <div class="grid" id="skillGrid"></div>
+    </section>
+
+    <section id="labs">
+      <h2>Laboratory Experiences</h2>
+      <div class="filters" id="filters"></div>
+      <div class="grid wide" id="labGrid"></div>
+    </section>
+
+    <section id="projects">
+      <h2>My Projects</h2>
+      <div class="grid wide" id="projectGrid"></div>
+    </section>
+
+    <section id="contact">
+      <h2>Contact Me</h2>
+      <ul class="links" id="links"></ul>
+      <form id="contactForm" novalidate>
+        <label>Name<input name="name" type="text" autocomplete="name"><small></small></label>
+        <label>Email<input name="email" type="email" autocomplete="email"><small></small></label>
+        <label>Subject<input name="subject" type="text"><small></small></label>
+        <label>Message<textarea name="message" rows="5"></textarea><small></small></label>
+        <button type="submit" class="btn">Send Message</button>
+        <p id="formStatus" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Patrick Laurence Lolor | All Rights Reserved</p>
+  </footer>
+  <button id="toTop" class="to-top" aria-label="Back to top">↑</button>
+
+  <dialog id="details">
+    <button class="close" aria-label="Close">×</button>
+    <div id="detailsBody"></div>
+  </dialog>
+
+  <script src="trick.js"></script>
+</body>
+</html>
